@@ -1,0 +1,4 @@
+# Only the final notebook is tracked
+*
+!.gitignore
+!Hotel price and cancellation prediction, clustering.ipynb
