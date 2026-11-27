@@ -1,6 +1,6 @@
 # Hotel Price and Cancellation Prediction, Clustering
 
-Group project (four members) on 119,390 bookings from a city hotel and a resort hotel in Portugal, July 2015 to August 2017 ([Kaggle: Hotel booking demand](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand)). The notebook answers three questions:
+119,390 bookings from a city hotel and a resort hotel in Portugal, July 2015 to August 2017 ([Kaggle: Hotel booking demand](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand)). The notebook answers three questions:
 
 | Task | Question | Methods | Result (test split) |
 |---|---|---|---|
